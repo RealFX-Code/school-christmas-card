@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Julekort</title>
+        <link rel="stylesheet" href="style.css" />
+        <script>
+            document.addEventListener("DOMContentLoaded", function(){
+                let sleigh = document.getElementById("sleigh");
+                let t = 0;
+                setInterval(function() {
+                    t+=0.005;
+                    sleigh.style.top = `${250 + (Math.sin(t) * 20)}px`;
+                }, 0);
+            });
+        </script>
+    </head>
+    <body>
+        <div id="content">
+            <div id="text">
+                <h1>God jul!</h1>
+                <h1>Til:...................</h1>
+                <h1>Fra:...................</h1>
+            </div>
+            <h2 id="house">🏠</h2>
+            <marquee id="sleigh">🎅🛷🦌🦌🦌🦌</marquee>
+            <div id="trees">
+                <h2>🎄</h2>
+                <h2>🎄</h2>
+                <h2>🎄</h2>
+                <h2>🎄</h2>
+                <h2>🎄</h2>
+            </div>
+            <div id="snow" />
+        </main>
+    </body>
+</html>
